@@ -1,11 +1,24 @@
-> **CultureReset fork of [frappe/marketplace](https://github.com/frappe/marketplace).** Marketplace for Frappe Apps.
->
-> - **Why it is here:** Saved for reference.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** see upstream; this fork does not change it. For updates and issues, use [upstream](https://github.com/frappe/marketplace).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of [frappe/marketplace](https://github.com/frappe/marketplace). Marketplace for Frappe Apps.
+
+- **Why it is here:** Saved for reference.
+- **Does anything run from it:** No.
+- **License:** see upstream; this fork does not change it.
+
+### What this fork changes
+
+Compared with upstream `main` (checked 2026-12-07), the default branch `main` has 1 CultureReset commit and is 1371 upstream commits behind:
+
+- `0b62eca` (2026-11-11) "docs: add a clear README of what this repo is and how it works". This added an 11-line "CultureReset fork" banner at the top of `README.md`. No code, config or other files changed. This section replaces that banner.
+
+The default branch has **no code changes**. Everything below this section is upstream's code and README as of the last sync.
+
+- Branch `cybercheck-main` exists but has no commits of its own (it is 0 ahead of `main`).
+
+**Last month (since 2026-11-07):** `0b62eca` 2026-11-11 docs: add a clear README of what this repo is and how it works.
+
+For updates and issues, use [upstream](https://github.com/frappe/marketplace). The upstream README follows unchanged.
 
 ---
 
